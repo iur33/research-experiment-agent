@@ -1,0 +1,3 @@
+runtime: [normal, lost_reply, checkpoint, no_checkpoint, divergence]
+finish: [valid, wrong_number, invented_run, test_split, missing]
+sandbox: [network, rootfs, host_path, secret, timeout]

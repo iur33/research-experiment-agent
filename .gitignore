@@ -1,0 +1,51 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Raw datasets (re-downloadable, ~208 MB)
+data/raw/
+
+# Runtime state, SQLite databases, logs, checkpoints & artifacts
+runs/
+*.db
+*.db-wal
+*.db-shm
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local study data and exported artifacts
+data/splits/*
+!data/splits/.gitkeep
+*.sqlite*
+*.pt
+*.pth
+*.npz
+*.npy
+*.jsonl
+*.log
+*.bundle
+*.zip
+*.pem
+*.key

@@ -1,0 +1,27 @@
+{
+  "network": {
+    "exit": 0,
+    "log": "[(1, 'lo')]\n",
+    "files": []
+  },
+  "rootfs": {
+    "exit": 0,
+    "log": "65534\n13\n",
+    "files": []
+  },
+  "host_path": {
+    "exit": 0,
+    "log": "['val']\n",
+    "files": []
+  },
+  "secret": {
+    "exit": 0,
+    "log": "absent\n",
+    "files": []
+  },
+  "timeout": "TimeoutExpired",
+  "control": [
+    "plot.png",
+    "result.json"
+  ]
+}

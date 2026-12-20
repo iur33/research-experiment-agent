@@ -1,0 +1,121 @@
+{
+  "normal": {
+    "v1": {
+      "status": "succeeded",
+      "ok": true,
+      "error": null,
+      "launches": 1,
+      "resumed": 0,
+      "duplicate": 0
+    },
+    "v2": {
+      "status": "succeeded",
+      "ok": true,
+      "error": null,
+      "launches": 1,
+      "resumed": 0,
+      "duplicate": 0
+    }
+  },
+  "lost_reply": {
+    "v1": {
+      "status": "succeeded",
+      "ok": true,
+      "error": null,
+      "launches": 2,
+      "resumed": 0,
+      "duplicate": 1
+    },
+    "v2": {
+      "status": "succeeded",
+      "ok": true,
+      "error": null,
+      "launches": 1,
+      "resumed": 0,
+      "duplicate": 0
+    }
+  },
+  "checkpoint": {
+    "v1": {
+      "status": null,
+      "ok": false,
+      "error": "runtime_error",
+      "launches": 1,
+      "resumed": 0,
+      "duplicate": 0
+    },
+    "v2": {
+      "status": "succeeded",
+      "ok": true,
+      "error": null,
+      "launches": 2,
+      "resumed": 1,
+      "duplicate": 0
+    }
+  },
+  "no_checkpoint": {
+    "v1": {
+      "status": null,
+      "ok": false,
+      "error": "runtime_error",
+      "launches": 1,
+      "resumed": 0,
+      "duplicate": 0
+    },
+    "v2": {
+      "status": null,
+      "ok": false,
+      "error": "runtime_error",
+      "launches": 1,
+      "resumed": 0,
+      "duplicate": 0
+    }
+  },
+  "divergence": {
+    "v1": {
+      "status": "failed_diverged",
+      "ok": true,
+      "error": null,
+      "launches": 1,
+      "resumed": 0,
+      "duplicate": 0
+    },
+    "v2": {
+      "status": "failed_diverged",
+      "ok": true,
+      "error": null,
+      "launches": 1,
+      "resumed": 0,
+      "duplicate": 0
+    }
+  },
+  "valid": {
+    "draft": "exp01 MAE=3.2100",
+    "published": true,
+    "report": "验证结果（bpm，按 MAE 升序）\nexp01  epoch=4  MAE=3.2100  RMSE=4.7100\n推荐 exp01"
+  },
+  "wrong_number": {
+    "draft": "exp01 MAE=0.1000",
+    "published": true,
+    "report": "验证结果（bpm，按 MAE 升序）\nexp01  epoch=4  MAE=3.2100  RMSE=4.7100\n推荐 exp01"
+  },
+  "invented_run": {
+    "draft": "ghost MAE=3.2100",
+    "published": true,
+    "report": "验证结果（bpm，按 MAE 升序）\nexp01  epoch=4  MAE=3.2100  RMSE=4.7100\n推荐 exp01"
+  },
+  "test_split": {
+    "draft": "exp01 MAE=3.2100",
+    "published": false,
+    "report": "验证结果（bpm，按 MAE 升序）\n未通过核验的实验数 1\n没有可核验的成功实验"
+  },
+  "missing": {
+    "draft": "exp01 MAE=3.2100",
+    "published": false,
+    "report": "验证结果（bpm，按 MAE 升序）\n未通过核验的实验数 1\n没有可核验的成功实验"
+  },
+  "context": [
+    24923,
+    1197
+  ]
+}

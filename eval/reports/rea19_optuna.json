@@ -1,0 +1,50 @@
+{
+  "seconds": 127.28,
+  "rows": [
+    {
+      "lr": 0.001,
+      "filter_ppg": false,
+      "dropout": 0.1,
+      "run_id": "rea19_optuna_exp01",
+      "best_val_mae": 3.4689,
+      "best_epoch": 10,
+      "best_val_rmse": 5.5802
+    },
+    {
+      "lr": 0.001,
+      "filter_ppg": false,
+      "dropout": 0.1,
+      "run_id": "rea19_optuna_exp02",
+      "best_val_mae": 3.4832,
+      "best_epoch": 10,
+      "best_val_rmse": 5.6084
+    },
+    {
+      "lr": 0.0005,
+      "filter_ppg": false,
+      "dropout": 0.1,
+      "run_id": "rea19_optuna_exp03",
+      "best_val_mae": 3.6418,
+      "best_epoch": 10,
+      "best_val_rmse": 5.8615
+    },
+    {
+      "lr": 0.001,
+      "filter_ppg": true,
+      "dropout": 0.3,
+      "run_id": "rea19_optuna_exp04",
+      "best_val_mae": 3.4232,
+      "best_epoch": 10,
+      "best_val_rmse": 5.7927
+    },
+    {
+      "lr": 0.001,
+      "filter_ppg": true,
+      "dropout": 0.3,
+      "run_id": "rea19_optuna_exp05",
+      "best_val_mae": 3.3941,
+      "best_epoch": 10,
+      "best_val_rmse": 5.8441
+    }
+  ]
+}

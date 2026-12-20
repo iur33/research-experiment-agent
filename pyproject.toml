@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "research-experiment-agent"
+version = "0.2.0"
+description = "Research Experiment Agent Harness & Managed Runtime for physiological time-series modeling"
+readme = "README.md"
+license = {file = "LICENSE"}
+authors = [{name = "iur33"}]
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.50.0",
+    "pydantic>=2.7.0",
+    "python-dotenv>=1.0.1",
+    "psutil>=5.9.8",
+    "numpy>=1.26.0",
+    "pandas>=2.2.0",
+]
+
+[project.optional-dependencies]
+ml = [
+    "torch>=2.2.0",
+    "scipy>=1.11.0",
+    "matplotlib>=3.8.0",
+]
+api = [
+    "httpx>=0.27",
+    "fastapi>=0.115.0",
+    "uvicorn>=0.30.0",
+]
+eval = [
+    "pyyaml>=6.0.1",
+    "optuna>=3.6.0",
+]
+sandbox = [
+    "docker>=7.1.0",
+]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.6.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["exp_agent*", "worker*", "eval*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
